@@ -1,0 +1,52 @@
+.grid-container {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: auto auto auto;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: aqua;
+}
+
+/* Grid Items */
+.item-a {
+  grid-column: span 2;
+  grid-row: 1;
+  background-color: white;
+}
+.item-b {
+  grid-column: 3;
+  grid-row: 1;
+  background-color: white;
+
+}
+.item-c {
+  grid-column:1;
+  grid-row: 2;
+  background-color: white;
+
+}
+/* .item-d {
+  grid-column: 1;
+  grid-row: 2;
+  background-color: white;
+
+}
+.item-e {
+  grid-column: 2;
+  grid-row: 2;
+  background-color: white;
+
+}
+
+.item-g {
+  grid-column: 1;
+  grid-row: 3;
+  background-color: white;
+
+}
+.item-h {
+  grid-column: 2;
+  grid-row: 3;
+  background-color: white;
+
+} */
